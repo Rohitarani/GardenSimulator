@@ -1,0 +1,14 @@
+{
+  "plants": [
+    { "name": "Kale", "amount": 1 },
+    { "name": "Basil", "amount": 1 },
+    { "name": "Okra", "amount": 1 },
+    { "name": "Pansy", "amount": 1 },
+    { "name": "Cactus", "amount": 1 },
+    { "name": "Tomato", "amount": 1 },
+    { "name": "Lettuce", "amount": 1 },
+    { "name": "Pepper", "amount": 1 },
+    { "name": "Rosemary", "amount": 1 },
+    { "name": "Sunflower", "amount": 1 }
+  ]
+}

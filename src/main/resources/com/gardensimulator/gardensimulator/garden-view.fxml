@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+           fx:controller="com.gardensimulator.gardensimulator.GardenController"
+           stylesheets="@garden.css">
+<BorderPane>
+
+    <top>
+        <StackPane styleClass="top-bar">
+            <padding><Insets top="15" right="14" bottom="14" left="14"/></padding>
+            <HBox spacing="18" alignment="CENTER_LEFT">
+                <Label text="GARDEN SIMULATOR" styleClass="app-title"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Help" onAction="#onHelpClick"/>
+                <Button text="End &amp; save" onAction="#onFinishClick"/>
+            </HBox>
+            <Button fx:id="simulateButton" onAction="#onSimulateClick" prefWidth="150" styleClass="main-button"/>
+        </StackPane>
+    </top>
+
+    <left>
+        <VBox spacing="10" prefWidth="370" styleClass="controls-panel">
+            <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+
+            <HBox spacing="14" alignment="CENTER_LEFT" styleClass="card">
+                <ImageView fx:id="weatherImage" fitWidth="96" fitHeight="96" preserveRatio="true"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <VBox spacing="4" alignment="CENTER_RIGHT">
+                    <Label fx:id="dayLabel" styleClass="section-title"/>
+                    <Label fx:id="weatherNameLabel" styleClass="weather"/>
+                    <Label fx:id="weatherTempLabel" styleClass="status"/>
+                    <Label fx:id="statusLabel" styleClass="status"/>
+                </VBox>
+            </HBox>
+
+            <VBox spacing="12" styleClass="card">
+                <Label text="Select Plant" styleClass="section-title" maxWidth="Infinity" alignment="CENTER"/>
+                <GridPane fx:id="plantChoiceBox" hgap="22" vgap="10" alignment="CENTER"/>
+
+            </VBox>
+
+            <VBox spacing="8" styleClass="card">
+                <Label text="Garden Controls" styleClass="section-title" maxWidth="Infinity" alignment="CENTER"/>
+
+                <HBox spacing="8" alignment="CENTER">
+                    <Button styleClass="control-tile,sprinkler-tile" onAction="#onSprinklerClick"
+                            contentDisplay="TOP" textAlignment="CENTER" wrapText="true"
+                            prefWidth="96" minHeight="106" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                        <text>Sprinkler&#10;System</text>
+                        <graphic>
+                            <ImageView fitWidth="56" fitHeight="40" preserveRatio="true">
+                                <image><Image url="@images/sprinkler.png"/></image>
+                            </ImageView>
+                        </graphic>
+                    </Button>
+                    <Button styleClass="control-tile,climate-tile" onAction="#onClimateClick"
+                            contentDisplay="TOP" textAlignment="CENTER" wrapText="true"
+                            prefWidth="96" minHeight="106" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                        <text>Climate&#10;Control</text>
+                        <graphic>
+                            <ImageView fitWidth="56" fitHeight="40" preserveRatio="true">
+                                <image><Image url="@images/thermometer.png"/></image>
+                            </ImageView>
+                        </graphic>
+                    </Button>
+                    <Button styleClass="control-tile,pest-tile" onAction="#onPesticideClick"
+                            contentDisplay="TOP" textAlignment="CENTER" wrapText="true"
+                            prefWidth="96" minHeight="106" maxWidth="Infinity" HBox.hgrow="ALWAYS">
+                        <text>Pest&#10;Control</text>
+                        <graphic>
+                            <ImageView fitWidth="56" fitHeight="40" preserveRatio="true">
+                                <image><Image url="@images/pesticide.png"/></image>
+                            </ImageView>
+                        </graphic>
+                    </Button>
+                </HBox>
+            </VBox>
+
+            <VBox spacing="8" styleClass="card" VBox.vgrow="ALWAYS">
+                <Label text="Garden Diary" styleClass="section-title" maxWidth="Infinity" alignment="CENTER"/>
+                <TextArea fx:id="logArea" editable="false" wrapText="true" VBox.vgrow="ALWAYS" minHeight="80"/>
+            </VBox>
+        </VBox>
+    </left>
+
+    <center>
+        <GridPane fx:id="gardenGrid" hgap="0" vgap="0">
+            <padding><Insets top="12" right="12" bottom="12" left="12"/></padding>
+        </GridPane>
+    </center>
+</BorderPane>
+
+    <VBox fx:id="messageBox" visible="false" alignment="CENTER"
+          style="-fx-background-color: rgba(0, 0, 0, 0.35);">
+        <VBox spacing="12" alignment="CENTER" maxWidth="640" maxHeight="-Infinity" styleClass="message-card">
+            <padding><Insets top="18" right="22" bottom="18" left="22"/></padding>
+            <Label fx:id="messageText" wrapText="true"/>
+            <Button text="OK" onAction="#onMessageOkClick" prefWidth="90" defaultButton="true"/>
+        </VBox>
+    </VBox>
+</StackPane>

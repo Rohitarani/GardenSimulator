@@ -1,0 +1,543 @@
+DAY, EVENT, EVENT_VALUE, PLANTS_ALIVE, DETAILS
+1, INITIALIZE, 0, 0, Empty garden started from the screen. Plant - then press Start garden.
+1, PLANT_ADDED, Kale, 1, Planted #1 Kale (Vegetable)
+1, WEATHER, Rainy, 1, Today is Rainy at 62 F
+1, RAIN, 18, 1, Rain added 18 water to every living plant
+1, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+1, PARASITE, Mealybugs, 1, No plant could be attacked by Mealybugs because no living plant is weak to it or they all have it already
+1, DAY_END, 62 F, 1, Day 1 is ending (rain today: 18)
+1, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+1, CLIMATE, 62, 1, Climate System: Temperature 62 F is fine - no action
+1, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+1, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+2, DAY_START, 70, 1, Day 2 begins. Weather reset to normal.
+2, WEATHER, Cloudy, 1, Today is Cloudy at 55 F
+2, DAY_END, 55 F, 1, Day 2 is ending (rain today: 0)
+2, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+2, CLIMATE, 55, 1, Climate System: Temperature 55 F is fine - no action
+2, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+2, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+3, DAY_START, 70, 1, Day 3 begins. Weather reset to normal.
+3, WEATHER, Rainy, 1, Today is Rainy at 58 F
+3, RAIN, 22, 1, Rain added 22 water to every living plant
+3, DAY_END, 58 F, 1, Day 3 is ending (rain today: 22)
+3, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+3, CLIMATE, 58, 1, Climate System: Temperature 58 F is fine - no action
+3, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+3, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+4, DAY_START, 70, 1, Day 4 begins. Weather reset to normal.
+4, WEATHER, Cloudy, 1, Today is Cloudy at 74 F
+4, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+4, PARASITE, Spider Mites, 1, No plant could be attacked by Spider Mites because no living plant is weak to it or they all have it already
+4, DAY_END, 74 F, 1, Day 4 is ending (rain today: 0)
+4, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+4, CLIMATE, 74, 1, Climate System: Temperature 74 F is fine - no action
+4, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+4, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+5, DAY_START, 70, 1, Day 5 begins. Weather reset to normal.
+5, WEATHER, Rainy, 1, Today is Rainy at 52 F
+5, RAIN, 25, 1, Rain added 25 water to every living plant
+5, DAY_END, 52 F, 1, Day 5 is ending (rain today: 25)
+5, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+5, HEATING, 3, 1, Climate System: Too cold (52 F) - heater raised it to 55 F
+5, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+5, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+6, DAY_START, 70, 1, Day 6 begins. Weather reset to normal.
+6, WEATHER, Cloudy, 1, Today is Cloudy at 75 F
+6, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+6, DAY_END, 75 F, 1, Day 6 is ending (rain today: 0)
+6, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+6, CLIMATE, 75, 1, Climate System: Temperature 75 F is fine - no action
+6, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+6, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+7, DAY_START, 70, 1, Day 7 begins. Weather reset to normal.
+7, WEATHER, Cloudy, 1, Today is Cloudy at 67 F
+7, PARASITE, Mealybugs, 1, No plant could be attacked by Mealybugs because no living plant is weak to it or they all have it already
+7, DAY_END, 67 F, 1, Day 7 is ending (rain today: 0)
+7, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+7, CLIMATE, 67, 1, Climate System: Temperature 67 F is fine - no action
+7, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+7, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+8, DAY_START, 70, 1, Day 8 begins. Weather reset to normal.
+8, WEATHER, Cloudy, 1, Today is Cloudy at 69 F
+8, DAY_END, 69 F, 1, Day 8 is ending (rain today: 0)
+8, WATERING, 5, 1, Watering System: Sprinklers gave 5 water to 1 dry plant(s)
+8, CLIMATE, 69, 1, Climate System: Temperature 69 F is fine - no action
+8, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+8, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+9, DAY_START, 70, 1, Day 9 begins. Weather reset to normal.
+9, WEATHER, Sunny, 1, Today is Sunny at 76 F
+9, DAY_END, 76 F, 1, Day 9 is ending (rain today: 0)
+9, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+9, COOLING, 1, 1, Climate System: Too hot (76 F) - cooler lowered it to 75 F
+9, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+9, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+10, DAY_START, 70, 1, Day 10 begins. Weather reset to normal.
+10, WEATHER, Rainy, 1, Today is Rainy at 46 F
+10, RAIN, 19, 1, Rain added 19 water to every living plant
+10, DAY_END, 46 F, 1, Day 10 is ending (rain today: 19)
+10, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+10, HEATING, 9, 1, Climate System: Too cold (46 F) - heater raised it to 55 F
+10, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+10, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+11, DAY_START, 70, 1, Day 11 begins. Weather reset to normal.
+11, WEATHER, Sunny, 1, Today is Sunny at 95 F
+11, HEALTH, #1 Kale, 1, too hot at 95 F - health reduced to 90
+11, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+11, PARASITE, Mealybugs, 1, No plant could be attacked by Mealybugs because no living plant is weak to it or they all have it already
+11, DAY_END, 95 F, 1, Day 11 is ending (rain today: 0)
+11, WATERING, 1, 1, Watering System: Sprinklers gave 1 water to 1 dry plant(s)
+11, COOLING, 20, 1, Climate System: Too hot (95 F) - cooler lowered it to 75 F
+11, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+11, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+12, DAY_START, 70, 1, Day 12 begins. Weather reset to normal.
+12, WEATHER, Cloudy, 1, Today is Cloudy at 77 F
+12, PARASITE, Spider Mites, 1, No plant could be attacked by Spider Mites because no living plant is weak to it or they all have it already
+12, DAY_END, 77 F, 1, Day 12 is ending (rain today: 0)
+12, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+12, COOLING, 2, 1, Climate System: Too hot (77 F) - cooler lowered it to 75 F
+12, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+12, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+13, DAY_START, 70, 1, Day 13 begins. Weather reset to normal.
+13, WEATHER, Sunny, 1, Today is Sunny at 103 F
+13, HEALTH, #1 Kale, 1, too hot at 103 F - health reduced to 90
+13, DAY_END, 103 F, 1, Day 13 is ending (rain today: 0)
+13, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+13, COOLING, 28, 1, Climate System: Too hot (103 F) - cooler lowered it to 75 F
+13, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+13, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+14, DAY_START, 70, 1, Day 14 begins. Weather reset to normal.
+14, WEATHER, Sunny, 1, Today is Sunny at 78 F
+14, DAY_END, 78 F, 1, Day 14 is ending (rain today: 0)
+14, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+14, COOLING, 3, 1, Climate System: Too hot (78 F) - cooler lowered it to 75 F
+14, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+14, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+15, DAY_START, 70, 1, Day 15 begins. Weather reset to normal.
+15, WEATHER, Sunny, 1, Today is Sunny at 98 F
+15, HEALTH, #1 Kale, 1, too hot at 98 F - health reduced to 90
+15, DAY_END, 98 F, 1, Day 15 is ending (rain today: 0)
+15, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+15, COOLING, 23, 1, Climate System: Too hot (98 F) - cooler lowered it to 75 F
+15, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+15, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+16, DAY_START, 70, 1, Day 16 begins. Weather reset to normal.
+16, WEATHER, Rainy, 1, Today is Rainy at 56 F
+16, RAIN, 19, 1, Rain added 19 water to every living plant
+16, PARASITE, Mealybugs, 1, No plant could be attacked by Mealybugs because no living plant is weak to it or they all have it already
+16, DAY_END, 56 F, 1, Day 16 is ending (rain today: 19)
+16, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+16, CLIMATE, 56, 1, Climate System: Temperature 56 F is fine - no action
+16, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+16, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+17, DAY_START, 70, 1, Day 17 begins. Weather reset to normal.
+17, WEATHER, Sunny, 1, Today is Sunny at 96 F
+17, HEALTH, #1 Kale, 1, too hot at 96 F - health reduced to 90
+17, DAY_END, 96 F, 1, Day 17 is ending (rain today: 0)
+17, WATERING, 1, 1, Watering System: Sprinklers gave 1 water to 1 dry plant(s)
+17, COOLING, 21, 1, Climate System: Too hot (96 F) - cooler lowered it to 75 F
+17, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+17, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+18, DAY_START, 70, 1, Day 18 begins. Weather reset to normal.
+18, WEATHER, Sunny, 1, Today is Sunny at 94 F
+18, HEALTH, #1 Kale, 1, too hot at 94 F - health reduced to 90
+18, DAY_END, 94 F, 1, Day 18 is ending (rain today: 0)
+18, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+18, COOLING, 19, 1, Climate System: Too hot (94 F) - cooler lowered it to 75 F
+18, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+18, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+19, DAY_START, 70, 1, Day 19 begins. Weather reset to normal.
+19, WEATHER, Rainy, 1, Today is Rainy at 50 F
+19, RAIN, 21, 1, Rain added 21 water to every living plant
+19, DAY_END, 50 F, 1, Day 19 is ending (rain today: 21)
+19, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+19, HEATING, 5, 1, Climate System: Too cold (50 F) - heater raised it to 55 F
+19, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+19, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+20, DAY_START, 70, 1, Day 20 begins. Weather reset to normal.
+20, WEATHER, Sunny, 1, Today is Sunny at 107 F
+20, HEALTH, #1 Kale, 1, too hot at 107 F - health reduced to 90
+20, DAY_END, 107 F, 1, Day 20 is ending (rain today: 0)
+20, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+20, COOLING, 32, 1, Climate System: Too hot (107 F) - cooler lowered it to 75 F
+20, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+20, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+21, DAY_START, 70, 1, Day 21 begins. Weather reset to normal.
+21, WEATHER, Sunny, 1, Today is Sunny at 77 F
+21, DAY_END, 77 F, 1, Day 21 is ending (rain today: 0)
+21, WATERING, 9, 1, Watering System: Sprinklers gave 9 water to 1 dry plant(s)
+21, COOLING, 2, 1, Climate System: Too hot (77 F) - cooler lowered it to 75 F
+21, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+21, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+22, DAY_START, 70, 1, Day 22 begins. Weather reset to normal.
+22, WEATHER, Sunny, 1, Today is Sunny at 75 F
+22, PARASITE, Aphids, 1, Aphids infested 1 plant(s): #1 Kale
+22, HEALTH, #1 Kale, 1, Aphids attack - health reduced to 92
+22, PARASITE, Spider Mites, 1, No plant could be attacked by Spider Mites because no living plant is weak to it or they all have it already
+22, DAY_END, 75 F, 1, Day 22 is ending (rain today: 0)
+22, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+22, CLIMATE, 75, 1, Climate System: Temperature 75 F is fine - no action
+22, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Aphids)
+22, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+23, DAY_START, 70, 1, Day 23 begins. Weather reset to normal.
+23, WEATHER, Sunny, 1, Today is Sunny at 92 F
+23, HEALTH, #1 Kale, 1, too hot at 92 F - health reduced to 90
+23, PARASITE, Aphids, 1, Aphids infested 1 plant(s): #1 Kale
+23, HEALTH, #1 Kale, 1, Aphids attack - health reduced to 82
+23, PARASITE, Mealybugs, 1, No plant could be attacked by Mealybugs because no living plant is weak to it or they all have it already
+23, DAY_END, 92 F, 1, Day 23 is ending (rain today: 0)
+23, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+23, COOLING, 17, 1, Climate System: Too hot (92 F) - cooler lowered it to 75 F
+23, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Aphids)
+23, PLANT_STATUS, #1 Kale, 1, healing - health increased to 92
+24, DAY_START, 70, 1, Day 24 begins. Weather reset to normal.
+24, WEATHER, Sunny, 1, Today is Sunny at 79 F
+24, DAY_END, 79 F, 1, Day 24 is ending (rain today: 0)
+24, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+24, COOLING, 4, 1, Climate System: Too hot (79 F) - cooler lowered it to 75 F
+24, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+24, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+25, DAY_START, 70, 1, Day 25 begins. Weather reset to normal.
+25, WEATHER, Cloudy, 1, Today is Cloudy at 64 F
+25, DAY_END, 64 F, 1, Day 25 is ending (rain today: 0)
+25, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+25, CLIMATE, 64, 1, Climate System: Temperature 64 F is fine - no action
+25, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+25, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+26, DAY_START, 70, 1, Day 26 begins. Weather reset to normal.
+26, WEATHER, Sunny, 1, Today is Sunny at 75 F
+26, PARASITE, Whiteflies, 1, Whiteflies infested 1 plant(s): #1 Kale
+26, HEALTH, #1 Kale, 1, Whiteflies attack - health reduced to 92
+26, DAY_END, 75 F, 1, Day 26 is ending (rain today: 0)
+26, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+26, CLIMATE, 75, 1, Climate System: Temperature 75 F is fine - no action
+26, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Whiteflies)
+26, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+27, DAY_START, 70, 1, Day 27 begins. Weather reset to normal.
+27, WEATHER, Cloudy, 1, Today is Cloudy at 62 F
+27, PARASITE, Aphids, 1, Aphids infested 1 plant(s): #1 Kale
+27, HEALTH, #1 Kale, 1, Aphids attack - health reduced to 92
+27, DAY_END, 62 F, 1, Day 27 is ending (rain today: 0)
+27, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+27, CLIMATE, 62, 1, Climate System: Temperature 62 F is fine - no action
+27, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Aphids)
+27, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+28, DAY_START, 70, 1, Day 28 begins. Weather reset to normal.
+28, WEATHER, Sunny, 1, Today is Sunny at 91 F
+28, HEALTH, #1 Kale, 1, too hot at 91 F - health reduced to 90
+28, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+28, DAY_END, 91 F, 1, Day 28 is ending (rain today: 0)
+28, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+28, COOLING, 16, 1, Climate System: Too hot (91 F) - cooler lowered it to 75 F
+28, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+28, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+29, DAY_START, 70, 1, Day 29 begins. Weather reset to normal.
+29, WEATHER, Sunny, 1, Today is Sunny at 76 F
+29, DAY_END, 76 F, 1, Day 29 is ending (rain today: 0)
+29, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+29, COOLING, 1, 1, Climate System: Too hot (76 F) - cooler lowered it to 75 F
+29, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+29, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+30, DAY_START, 70, 1, Day 30 begins. Weather reset to normal.
+30, WEATHER, Cloudy, 1, Today is Cloudy at 61 F
+30, DAY_END, 61 F, 1, Day 30 is ending (rain today: 0)
+30, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+30, CLIMATE, 61, 1, Climate System: Temperature 61 F is fine - no action
+30, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+30, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+31, DAY_START, 70, 1, Day 31 begins. Weather reset to normal.
+31, WEATHER, Cloudy, 1, Today is Cloudy at 74 F
+31, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+31, DAY_END, 74 F, 1, Day 31 is ending (rain today: 0)
+31, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+31, CLIMATE, 74, 1, Climate System: Temperature 74 F is fine - no action
+31, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+31, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+32, DAY_START, 70, 1, Day 32 begins. Weather reset to normal.
+32, WEATHER, Sunny, 1, Today is Sunny at 101 F
+32, HEALTH, #1 Kale, 1, too hot at 101 F - health reduced to 90
+32, PARASITE, Spider Mites, 1, No plant could be attacked by Spider Mites because no living plant is weak to it or they all have it already
+32, DAY_END, 101 F, 1, Day 32 is ending (rain today: 0)
+32, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+32, COOLING, 26, 1, Climate System: Too hot (101 F) - cooler lowered it to 75 F
+32, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+32, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+33, DAY_START, 70, 1, Day 33 begins. Weather reset to normal.
+33, WEATHER, Cloudy, 1, Today is Cloudy at 61 F
+33, DAY_END, 61 F, 1, Day 33 is ending (rain today: 0)
+33, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+33, CLIMATE, 61, 1, Climate System: Temperature 61 F is fine - no action
+33, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+33, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+34, DAY_START, 70, 1, Day 34 begins. Weather reset to normal.
+34, WEATHER, Rainy, 1, Today is Rainy at 40 F
+34, RAIN, 20, 1, Rain added 20 water to every living plant
+34, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+34, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+34, PARASITE, Spider Mites, 1, No plant could be attacked by Spider Mites because no living plant is weak to it or they all have it already
+34, DAY_END, 40 F, 1, Day 34 is ending (rain today: 20)
+34, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+34, HEATING, 15, 1, Climate System: Too cold (40 F) - heater raised it to 55 F
+34, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+34, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+35, DAY_START, 70, 1, Day 35 begins. Weather reset to normal.
+35, WEATHER, Sunny, 1, Today is Sunny at 88 F
+35, HEALTH, #1 Kale, 1, too hot at 88 F - health reduced to 90
+35, PARASITE, Aphids, 1, Aphids infested 1 plant(s): #1 Kale
+35, HEALTH, #1 Kale, 1, Aphids attack - health reduced to 82
+35, PARASITE, Spider Mites, 1, No plant could be attacked by Spider Mites because no living plant is weak to it or they all have it already
+35, DAY_END, 88 F, 1, Day 35 is ending (rain today: 0)
+35, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+35, COOLING, 13, 1, Climate System: Too hot (88 F) - cooler lowered it to 75 F
+35, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Aphids)
+35, PLANT_STATUS, #1 Kale, 1, healing - health increased to 92
+36, DAY_START, 70, 1, Day 36 begins. Weather reset to normal.
+36, WEATHER, Sunny, 1, Today is Sunny at 105 F
+36, HEALTH, #1 Kale, 1, too hot at 105 F - health reduced to 82
+36, PARASITE, Aphids, 1, Aphids infested 1 plant(s): #1 Kale
+36, HEALTH, #1 Kale, 1, Aphids attack - health reduced to 74
+36, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+36, DAY_END, 105 F, 1, Day 36 is ending (rain today: 0)
+36, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+36, COOLING, 30, 1, Climate System: Too hot (105 F) - cooler lowered it to 75 F
+36, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Aphids)
+36, PLANT_STATUS, #1 Kale, 1, healing - health increased to 84
+37, DAY_START, 70, 1, Day 37 begins. Weather reset to normal.
+37, WEATHER, Rainy, 1, Today is Rainy at 63 F
+37, RAIN, 18, 1, Rain added 18 water to every living plant
+37, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+37, PARASITE, Mealybugs, 1, No plant could be attacked by Mealybugs because no living plant is weak to it or they all have it already
+37, DAY_END, 63 F, 1, Day 37 is ending (rain today: 18)
+37, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+37, CLIMATE, 63, 1, Climate System: Temperature 63 F is fine - no action
+37, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+37, PLANT_STATUS, #1 Kale, 1, healing - health increased to 94
+38, DAY_START, 70, 1, Day 38 begins. Weather reset to normal.
+38, WEATHER, Sunny, 1, Today is Sunny at 95 F
+38, HEALTH, #1 Kale, 1, too hot at 95 F - health reduced to 84
+38, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+38, DAY_END, 95 F, 1, Day 38 is ending (rain today: 0)
+38, WATERING, 2, 1, Watering System: Sprinklers gave 2 water to 1 dry plant(s)
+38, COOLING, 20, 1, Climate System: Too hot (95 F) - cooler lowered it to 75 F
+38, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+38, PLANT_STATUS, #1 Kale, 1, healing - health increased to 94
+39, DAY_START, 70, 1, Day 39 begins. Weather reset to normal.
+39, WEATHER, Sunny, 1, Today is Sunny at 109 F
+39, HEALTH, #1 Kale, 1, too hot at 109 F - health reduced to 84
+39, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+39, PARASITE, Mealybugs, 1, No plant could be attacked by Mealybugs because no living plant is weak to it or they all have it already
+39, DAY_END, 109 F, 1, Day 39 is ending (rain today: 0)
+39, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+39, COOLING, 34, 1, Climate System: Too hot (109 F) - cooler lowered it to 75 F
+39, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+39, PLANT_STATUS, #1 Kale, 1, healing - health increased to 94
+40, DAY_START, 70, 1, Day 40 begins. Weather reset to normal.
+40, WEATHER, Rainy, 1, Today is Rainy at 63 F
+40, RAIN, 20, 1, Rain added 20 water to every living plant
+40, PARASITE, Aphids, 1, Aphids infested 1 plant(s): #1 Kale
+40, HEALTH, #1 Kale, 1, Aphids attack - health reduced to 86
+40, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+40, DAY_END, 63 F, 1, Day 40 is ending (rain today: 20)
+40, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+40, CLIMATE, 63, 1, Climate System: Temperature 63 F is fine - no action
+40, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Aphids)
+40, PLANT_STATUS, #1 Kale, 1, healing - health increased to 96
+41, DAY_START, 70, 1, Day 41 begins. Weather reset to normal.
+41, WEATHER, Rainy, 1, Today is Rainy at 64 F
+41, RAIN, 19, 1, Rain added 19 water to every living plant
+41, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+41, DAY_END, 64 F, 1, Day 41 is ending (rain today: 19)
+41, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+41, CLIMATE, 64, 1, Climate System: Temperature 64 F is fine - no action
+41, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+41, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+42, DAY_START, 70, 1, Day 42 begins. Weather reset to normal.
+42, WEATHER, Cloudy, 1, Today is Cloudy at 59 F
+42, DAY_END, 59 F, 1, Day 42 is ending (rain today: 0)
+42, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+42, CLIMATE, 59, 1, Climate System: Temperature 59 F is fine - no action
+42, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+42, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+43, DAY_START, 70, 1, Day 43 begins. Weather reset to normal.
+43, WEATHER, Cloudy, 1, Today is Cloudy at 84 F
+43, HEALTH, #1 Kale, 1, too hot at 84 F - health reduced to 90
+43, DAY_END, 84 F, 1, Day 43 is ending (rain today: 0)
+43, WATERING, 1, 1, Watering System: Sprinklers gave 1 water to 1 dry plant(s)
+43, COOLING, 9, 1, Climate System: Too hot (84 F) - cooler lowered it to 75 F
+43, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+43, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+44, DAY_START, 70, 1, Day 44 begins. Weather reset to normal.
+44, WEATHER, Cloudy, 1, Today is Cloudy at 59 F
+44, DAY_END, 59 F, 1, Day 44 is ending (rain today: 0)
+44, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+44, CLIMATE, 59, 1, Climate System: Temperature 59 F is fine - no action
+44, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+44, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+45, DAY_START, 70, 1, Day 45 begins. Weather reset to normal.
+45, WEATHER, Cloudy, 1, Today is Cloudy at 83 F
+45, HEALTH, #1 Kale, 1, too hot at 83 F - health reduced to 90
+45, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+45, DAY_END, 83 F, 1, Day 45 is ending (rain today: 0)
+45, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+45, COOLING, 8, 1, Climate System: Too hot (83 F) - cooler lowered it to 75 F
+45, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+45, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+46, DAY_START, 70, 1, Day 46 begins. Weather reset to normal.
+46, WEATHER, Sunny, 1, Today is Sunny at 102 F
+46, HEALTH, #1 Kale, 1, too hot at 102 F - health reduced to 90
+46, DAY_END, 102 F, 1, Day 46 is ending (rain today: 0)
+46, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+46, COOLING, 27, 1, Climate System: Too hot (102 F) - cooler lowered it to 75 F
+46, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+46, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+47, DAY_START, 70, 1, Day 47 begins. Weather reset to normal.
+47, WEATHER, Rainy, 1, Today is Rainy at 63 F
+47, RAIN, 23, 1, Rain added 23 water to every living plant
+47, PARASITE, Aphids, 1, Aphids infested 1 plant(s): #1 Kale
+47, HEALTH, #1 Kale, 1, Aphids attack - health reduced to 92
+47, DAY_END, 63 F, 1, Day 47 is ending (rain today: 23)
+47, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+47, CLIMATE, 63, 1, Climate System: Temperature 63 F is fine - no action
+47, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Aphids)
+47, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+48, DAY_START, 70, 1, Day 48 begins. Weather reset to normal.
+48, WEATHER, Sunny, 1, Today is Sunny at 114 F
+48, HEALTH, #1 Kale, 1, too hot at 114 F - health reduced to 90
+48, PARASITE, Mealybugs, 1, No plant could be attacked by Mealybugs because no living plant is weak to it or they all have it already
+48, DAY_END, 114 F, 1, Day 48 is ending (rain today: 0)
+48, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+48, COOLING, 39, 1, Climate System: Too hot (114 F) - cooler lowered it to 75 F
+48, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+48, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+49, DAY_START, 70, 1, Day 49 begins. Weather reset to normal.
+49, WEATHER, Cloudy, 1, Today is Cloudy at 57 F
+49, PARASITE, Aphids, 1, Aphids infested 1 plant(s): #1 Kale
+49, HEALTH, #1 Kale, 1, Aphids attack - health reduced to 92
+49, PARASITE, Spider Mites, 1, No plant could be attacked by Spider Mites because no living plant is weak to it or they all have it already
+49, DAY_END, 57 F, 1, Day 49 is ending (rain today: 0)
+49, WATERING, 7, 1, Watering System: Sprinklers gave 7 water to 1 dry plant(s)
+49, CLIMATE, 57, 1, Climate System: Temperature 57 F is fine - no action
+49, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Aphids)
+49, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+50, DAY_START, 70, 1, Day 50 begins. Weather reset to normal.
+50, WEATHER, Cloudy, 1, Today is Cloudy at 60 F
+50, PARASITE, Mealybugs, 1, No plant could be attacked by Mealybugs because no living plant is weak to it or they all have it already
+50, DAY_END, 60 F, 1, Day 50 is ending (rain today: 0)
+50, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+50, CLIMATE, 60, 1, Climate System: Temperature 60 F is fine - no action
+50, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+50, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+51, DAY_START, 70, 1, Day 51 begins. Weather reset to normal.
+51, WEATHER, Cloudy, 1, Today is Cloudy at 55 F
+51, DAY_END, 55 F, 1, Day 51 is ending (rain today: 0)
+51, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+51, CLIMATE, 55, 1, Climate System: Temperature 55 F is fine - no action
+51, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+51, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+52, DAY_START, 70, 1, Day 52 begins. Weather reset to normal.
+52, WEATHER, Sunny, 1, Today is Sunny at 92 F
+52, HEALTH, #1 Kale, 1, too hot at 92 F - health reduced to 90
+52, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+52, DAY_END, 92 F, 1, Day 52 is ending (rain today: 0)
+52, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+52, COOLING, 17, 1, Climate System: Too hot (92 F) - cooler lowered it to 75 F
+52, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+52, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+53, DAY_START, 70, 1, Day 53 begins. Weather reset to normal.
+53, WEATHER, Cloudy, 1, Today is Cloudy at 56 F
+53, PARASITE, Aphids, 1, Aphids infested 1 plant(s): #1 Kale
+53, HEALTH, #1 Kale, 1, Aphids attack - health reduced to 92
+53, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+53, DAY_END, 56 F, 1, Day 53 is ending (rain today: 0)
+53, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+53, CLIMATE, 56, 1, Climate System: Temperature 56 F is fine - no action
+53, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Aphids)
+53, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+54, DAY_START, 70, 1, Day 54 begins. Weather reset to normal.
+54, WEATHER, Rainy, 1, Today is Rainy at 52 F
+54, RAIN, 23, 1, Rain added 23 water to every living plant
+54, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+54, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+54, PARASITE, Whiteflies, 1, Whiteflies infested 1 plant(s): #1 Kale
+54, HEALTH, #1 Kale, 1, Whiteflies attack - health reduced to 92
+54, DAY_END, 52 F, 1, Day 54 is ending (rain today: 23)
+54, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+54, HEATING, 3, 1, Climate System: Too cold (52 F) - heater raised it to 55 F
+54, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Whiteflies)
+54, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+55, DAY_START, 70, 1, Day 55 begins. Weather reset to normal.
+55, WEATHER, Cloudy, 1, Today is Cloudy at 73 F
+55, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+55, PARASITE, Spider Mites, 1, No plant could be attacked by Spider Mites because no living plant is weak to it or they all have it already
+55, DAY_END, 73 F, 1, Day 55 is ending (rain today: 0)
+55, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+55, CLIMATE, 73, 1, Climate System: Temperature 73 F is fine - no action
+55, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+55, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+56, DAY_START, 70, 1, Day 56 begins. Weather reset to normal.
+56, WEATHER, Rainy, 1, Today is Rainy at 50 F
+56, RAIN, 21, 1, Rain added 21 water to every living plant
+56, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+56, DAY_END, 50 F, 1, Day 56 is ending (rain today: 21)
+56, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+56, HEATING, 5, 1, Climate System: Too cold (50 F) - heater raised it to 55 F
+56, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+56, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+57, DAY_START, 70, 1, Day 57 begins. Weather reset to normal.
+57, WEATHER, Sunny, 1, Today is Sunny at 108 F
+57, HEALTH, #1 Kale, 1, too hot at 108 F - health reduced to 90
+57, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+57, PARASITE, Mealybugs, 1, No plant could be attacked by Mealybugs because no living plant is weak to it or they all have it already
+57, DAY_END, 108 F, 1, Day 57 is ending (rain today: 0)
+57, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+57, COOLING, 33, 1, Climate System: Too hot (108 F) - cooler lowered it to 75 F
+57, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+57, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+58, DAY_START, 70, 1, Day 58 begins. Weather reset to normal.
+58, WEATHER, Rainy, 1, Today is Rainy at 54 F
+58, RAIN, 21, 1, Rain added 21 water to every living plant
+58, DAY_END, 54 F, 1, Day 58 is ending (rain today: 21)
+58, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+58, HEATING, 1, 1, Climate System: Too cold (54 F) - heater raised it to 55 F
+58, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+58, PLANT_STATUS, #1 Kale, 1, no problems - health 100
+59, DAY_START, 70, 1, Day 59 begins. Weather reset to normal.
+59, WEATHER, Sunny, 1, Today is Sunny at 101 F
+59, HEALTH, #1 Kale, 1, too hot at 101 F - health reduced to 90
+59, DAY_END, 101 F, 1, Day 59 is ending (rain today: 0)
+59, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+59, COOLING, 26, 1, Climate System: Too hot (101 F) - cooler lowered it to 75 F
+59, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+59, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+60, DAY_START, 70, 1, Day 60 begins. Weather reset to normal.
+60, WEATHER, Cloudy, 1, Today is Cloudy at 82 F
+60, HEALTH, #1 Kale, 1, too hot at 82 F - health reduced to 90
+60, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+60, DAY_END, 82 F, 1, Day 60 is ending (rain today: 0)
+60, WATERING, 5, 1, Watering System: Sprinklers gave 5 water to 1 dry plant(s)
+60, COOLING, 7, 1, Climate System: Too hot (82 F) - cooler lowered it to 75 F
+60, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+60, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+61, DAY_START, 70, 1, Day 61 begins. Weather reset to normal.
+61, WEATHER, Sunny, 1, Today is Sunny at 100 F
+61, HEALTH, #1 Kale, 1, too hot at 100 F - health reduced to 90
+61, PARASITE, Whiteflies, 1, Whiteflies infested 1 plant(s): #1 Kale
+61, HEALTH, #1 Kale, 1, Whiteflies attack - health reduced to 82
+61, DAY_END, 100 F, 1, Day 61 is ending (rain today: 0)
+61, WATERING, 10, 1, Watering System: Sprinklers gave 10 water to 1 dry plant(s)
+61, COOLING, 25, 1, Climate System: Too hot (100 F) - cooler lowered it to 75 F
+61, PEST_CONTROL, 1, 1, Pest Control: Sprayed pesticide on: #1 Kale (Whiteflies)
+61, PLANT_STATUS, #1 Kale, 1, healing - health increased to 92
+62, DAY_START, 70, 1, Day 62 begins. Weather reset to normal.
+62, WEATHER, Rainy, 1, Today is Rainy at 42 F
+62, RAIN, 19, 1, Rain added 19 water to every living plant
+62, PARASITE, Hornworms, 1, No plant could be attacked by Hornworms because no living plant is weak to it or they all have it already
+62, PARASITE, Scale Insects, 1, No plant could be attacked by Scale Insects because no living plant is weak to it or they all have it already
+62, DAY_END, 42 F, 1, Day 62 is ending (rain today: 19)
+62, WATERING, 0, 1, Watering System: Moisture sensors OK - sprinklers not needed
+62, HEATING, 13, 1, Climate System: Too cold (42 F) - heater raised it to 55 F
+62, PEST_CONTROL, 0, 1, Pest Control: Pest sensors found nothing to spray
+62, PLANT_STATUS, #1 Kale, 1, healing - health increased to 100
+63, DAY_START, 70, 1, Day 63 begins. Weather reset to normal.
+63, WEATHER, Sunny, 1, Today is Sunny at 113 F
+63, HEALTH, #1 Kale, 1, too hot at 113 F - health reduced to 90

@@ -1,0 +1,132 @@
+.root {
+    -fx-background-color: #fbf8f1;
+    -fx-font-size: 13;
+}
+
+.top-bar {
+    -fx-background-color: #dfe8d5;
+}
+.app-title {
+    -fx-font-size: 24;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2f4f2f;
+}
+.weather {
+    -fx-font-size: 21;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2f4f2f;
+}
+.status {
+    -fx-font-size: 14;
+    -fx-text-fill: #4f634f;
+}
+
+.controls-panel {
+    -fx-background-color: #eef2e8;
+}
+
+.card {
+    -fx-background-color: #fffdf8;
+    -fx-background-radius: 12;
+    -fx-padding: 10 14 10 14;
+}
+.section-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2f4f2f;
+    -fx-font-size: 14;
+}
+.hint {
+    -fx-font-size: 11;
+    -fx-text-fill: #7a877a;
+}
+.label, .radio-button {
+    -fx-text-fill: #3b4a3b;
+}
+.radio-button {
+    -fx-font-size: 15;
+    -fx-graphic-text-gap: 6;
+}
+
+.button {
+    -fx-background-color: #7a9e7e;
+    -fx-text-fill: white;
+    -fx-background-radius: 14;
+    -fx-padding: 5 12 5 12;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #5f8763;
+}
+.main-button {
+    -fx-background-color: #3f7d4a;
+    -fx-font-weight: bold;
+}
+
+.text-area {
+    -fx-background-color: transparent;
+}
+.text-area .content {
+    -fx-background-color: #fffdf8;
+    -fx-background-radius: 8;
+}
+
+.health-bar .track {
+    -fx-background-color: white, #efe6d6;
+    -fx-background-insets: 0, 2;
+    -fx-background-radius: 5, 3;
+}
+.health-bar .bar {
+    -fx-background-radius: 3;
+    -fx-background-insets: 2;
+    -fx-padding: 5;
+}
+
+.soil-square {
+    -fx-background-color: #fbf1e6;
+    -fx-background-image: url("images/soilbox.png");
+    -fx-background-size: stretch;
+    -fx-background-radius: 0;
+    -fx-border-color: #e2cbb0;
+    -fx-border-width: 1;
+    -fx-border-radius: 0;
+    -fx-padding: 2;
+}
+
+.pest-badge {
+    -fx-background-color: #fff4ef;
+    -fx-background-radius: 14;
+    -fx-border-color: #e07a6a;
+    -fx-border-width: 2;
+    -fx-border-radius: 14;
+    -fx-padding: 2 6 2 6;
+}
+
+.message-card {
+    -fx-background-color: #fffdf8;
+    -fx-background-radius: 12;
+    -fx-border-color: #7a9e7e;
+    -fx-border-width: 2;
+    -fx-border-radius: 12;
+}
+
+.control-tile, .control-tile:hover {
+    -fx-background-color: #eef4e9;
+}
+.control-tile {
+    -fx-background-radius: 14;
+    -fx-border-color: #d3e0c8;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 14;
+    -fx-text-fill: #2f4f2f;
+    -fx-font-size: 13;
+    -fx-font-weight: bold;
+    -fx-padding: 6 4 6 4;
+    -fx-graphic-text-gap: 4;
+}
+.control-tile:hover {
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.2), 8, 0, 0, 2);
+}
+.control-tile:pressed {
+    -fx-opacity: 0.8;
+}
+
