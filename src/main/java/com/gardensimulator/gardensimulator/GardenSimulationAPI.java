@@ -171,6 +171,12 @@ public class GardenSimulationAPI {
     }
 
     public synchronized void startClock(long dayLengthMillis) {
+        makeSureGardenExists();
+        if (dayLengthMillis <= 0) {
+            GardenLog.write(garden.getDay(), "CLOCK", "" + dayLengthMillis, garden.countAlivePlants(),
+                    "Ignored: day length must be more than 0 milliseconds");
+            return;
+        }
         if (timer != null) {
             timer.stop();
         }

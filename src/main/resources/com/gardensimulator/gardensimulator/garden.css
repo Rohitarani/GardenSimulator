@@ -33,7 +33,7 @@
 .section-title {
     -fx-font-weight: bold;
     -fx-text-fill: #2f4f2f;
-    -fx-font-size: 14;
+    -fx-font-size: 24;
 }
 .hint {
     -fx-font-size: 11;

@@ -53,6 +53,10 @@ public class ConfigReader {
     private static void addPlantsFromText(Garden garden, String text) {
         int position = text.indexOf("\"name\"");
         while (position != -1) {
+            int entryEnd = text.indexOf('}', position);
+            if (entryEnd == -1) {
+                entryEnd = text.length();
+            }
             try {
                 int colon = text.indexOf(':', position);
                 int firstQuote = text.indexOf('"', colon + 1);
@@ -60,6 +64,9 @@ public class ConfigReader {
                 String name = text.substring(firstQuote + 1, secondQuote).trim();
 
                 int amountKey = text.indexOf("\"amount\"", secondQuote);
+                if (amountKey == -1 || amountKey > entryEnd) {
+                    throw new Exception("no amount for " + name);
+                }
                 int amountColon = text.indexOf(':', amountKey);
                 int start = amountColon + 1;
                 while (start < text.length() && text.charAt(start) == ' ') {
@@ -68,6 +75,9 @@ public class ConfigReader {
                 int end = start;
                 while (end < text.length() && Character.isDigit(text.charAt(end))) {
                     end++;
+                }
+                if (end == start) {
+                    throw new Exception("amount for " + name + " is not a whole number");
                 }
                 int amount = Integer.parseInt(text.substring(start, end));
 
@@ -80,12 +90,11 @@ public class ConfigReader {
                     }
                     garden.addPlant(plant);
                 }
-                position = text.indexOf("\"name\"", secondQuote);
             } catch (Exception e) {
                 GardenLog.write(garden.getDay(), "CONFIG", "error", garden.countAlivePlants(),
-                        "Could not read part of the config file: " + e.getMessage());
-                position = -1;
+                        "Bad plant entry was skipped: " + e.getMessage());
             }
+            position = text.indexOf("\"name\"", entryEnd);
         }
     }
 

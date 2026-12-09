@@ -43,7 +43,7 @@ public class GardenController {
     private static final int CHOICE_PICTURE_SIZE = 32;
     private static final String START_TEXT = "\u25B6  Start garden";
     private static final String PAUSE_TEXT = "\u275A\u275A  Pause";
-    private static final long SCREEN_DAY_MILLIS = 3 * 1000;
+    private static final long SCREEN_DAY_MILLIS = 4 * 1000;
     private static final double PEST_CHANCE = 0.15;
     @FXML private Label statusLabel;
     @FXML private Label dayLabel;

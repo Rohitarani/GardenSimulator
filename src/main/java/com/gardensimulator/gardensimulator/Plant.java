@@ -5,8 +5,7 @@ import java.util.ArrayList;
 public abstract class Plant {
     private static final int TEMPERATURE_DAMAGE = 10;
     private static final int PARASITE_DAMAGE = 8;
-
-    private static int nextId = 1;
+    private static final int MAX_WATER = 1000000;
 
     private int id;
     private String species;
@@ -20,13 +19,8 @@ public abstract class Plant {
     private int daysInfested;
     private boolean alive;
 
-    public static void resetIdCounter() {
-        nextId = 1;
-    }
-
     public Plant(String species, int waterRequirement, int minTemp, int maxTemp) {
-        this.id = nextId;
-        nextId++;
+        this.id = 0; // the garden gives the real id when the plant is added
         this.species = species;
         this.waterRequirement = waterRequirement;
         this.minTemp = minTemp;
@@ -47,8 +41,18 @@ public abstract class Plant {
 
     public void addWater(int amount) {
         if (alive && amount > 0) {
-            waterLevel = waterLevel + amount;
+            // stop at MAX_WATER so a huge number cannot overflow
+            if (amount > MAX_WATER - waterLevel) {
+                waterLevel = MAX_WATER;
+            } else {
+                waterLevel = waterLevel + amount;
+            }
         }
+    }
+
+    // only classes in this package (the Garden) can set the id
+    void setId(int id) {
+        this.id = id;
     }
 
     public void addParasite(String parasiteName) {

@@ -4,6 +4,7 @@ public class Weather {
     private static final int NORMAL_TEMPERATURE = 70;
     private static final int MIN_TEMPERATURE = 40;
     private static final int MAX_TEMPERATURE = 120;
+    private static final int MAX_RAIN = 1000000;
 
     private int rainToday;
     private int temperature;
@@ -19,7 +20,12 @@ public class Weather {
 
     public void addRain(int amount) {
         if (amount > 0) {
-            rainToday = rainToday + amount;
+            // stop at MAX_RAIN so a huge number cannot overflow
+            if (amount > MAX_RAIN - rainToday) {
+                rainToday = MAX_RAIN;
+            } else {
+                rainToday = rainToday + amount;
+            }
         }
     }
 

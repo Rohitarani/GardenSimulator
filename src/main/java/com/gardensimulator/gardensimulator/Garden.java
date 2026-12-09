@@ -12,9 +12,9 @@ public class Garden {
     private PestControl pestControl;
     private Weather weather;
     private int day;
+    private int nextPlantId;
 
     public Garden() {
-        Plant.resetIdCounter();
         plants = new ArrayList<Plant>();
         weather = new Weather();
         wateringSystem = new WateringSystem();
@@ -25,9 +25,18 @@ public class Garden {
         modules.add(climateSystem);
         modules.add(pestControl);
         day = 1;
+        nextPlantId = 1;
     }
 
-    public void addPlant(Plant plant) {
+    public void addPlant(Plant plant) throws Exception {
+        if (plant == null) {
+            throw new Exception("no plant was given");
+        }
+        if (plants.contains(plant)) {
+            throw new Exception("this plant is already in the garden");
+        }
+        plant.setId(nextPlantId);
+        nextPlantId++;
         plants.add(plant);
         GardenLog.write(day, "PLANT_ADDED", plant.getSpecies(), countAlivePlants(),
                 "Planted #" + plant.getId() + " " + plant.getSpecies() + " (" + plant.getKind() + ")");
@@ -85,6 +94,7 @@ public class Garden {
                     "Ignored: no parasite name was given");
             return;
         }
+        parasiteName = parasiteName.trim();
         ArrayList<Plant> canAttack = new ArrayList<Plant>();
         for (int i = 0; i < plants.size(); i++) {
             Plant p = plants.get(i);
@@ -149,6 +159,9 @@ public class Garden {
                         "Problem updating this plant: " + e.getMessage());
             }
         }
+
+        // status of every plant at the end of this day, before the next day starts
+        logState();
 
         weather.resetForNewDay();
         day++;
