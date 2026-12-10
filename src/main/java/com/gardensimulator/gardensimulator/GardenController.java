@@ -6,22 +6,28 @@ import javafx.application.Platform;
 import javafx.event.ActionEvent;
 import javafx.event.EventHandler;
 import javafx.fxml.FXML;
+import javafx.geometry.Insets;
 import javafx.geometry.Pos;
+import javafx.scene.Scene;
 import javafx.scene.control.Button;
 import javafx.scene.control.ContentDisplay;
 import javafx.scene.control.Label;
 import javafx.scene.control.TextArea;
 import javafx.scene.control.ProgressBar;
 import javafx.scene.control.RadioButton;
+import javafx.scene.control.ScrollPane;
 import javafx.scene.control.ToggleGroup;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.scene.layout.ColumnConstraints;
 import javafx.scene.layout.GridPane;
 import javafx.scene.layout.HBox;
+import javafx.scene.layout.Priority;
+import javafx.scene.layout.Region;
 import javafx.scene.layout.RowConstraints;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
+import javafx.stage.Stage;
 import javafx.util.Duration;
 
 import java.net.URL;
@@ -43,7 +49,7 @@ public class GardenController {
     private static final int CHOICE_PICTURE_SIZE = 32;
     private static final String START_TEXT = "\u25B6  Start garden";
     private static final String PAUSE_TEXT = "\u275A\u275A  Pause";
-    private static final long SCREEN_DAY_MILLIS = 4 * 1000;
+    private static final long SCREEN_DAY_MILLIS = 10 * 1000;
     private static final double PEST_CHANCE = 0.15;
     @FXML private Label statusLabel;
     @FXML private Label dayLabel;
@@ -66,6 +72,7 @@ public class GardenController {
     private int lastDaySeen = 0;
     private HashMap<String, Image> pictures = new HashMap<>();
     private String safeRanges = "";
+    private Stage helpWindow;
 
     @FXML
     public void initialize() {
@@ -200,28 +207,183 @@ public class GardenController {
 
     @FXML
     protected void onHelpClick() {
-        showInfo("HOW TO USE\n\n"
-              + "1. Plant: choose a plant on the left, then click an empty square\n"
-              + "   (or a dead plant) to plant it. Click a living plant to see its details.\n"
-              + "2. Press Start garden. One day passes every 10 seconds, the weather changes and pests may\n"
-              + "   appear by themselves. Press Pause to stop.\n\n"
-              + "Weather: each day is Sunny (hot), Cloudy (mild) or Rainy (cool, it rains).\n"
-              + "The weather card (top left) shows the day, the weather, the temperature and how many plants are alive.\n"
-              + "Sprinklers: water dry plants now.\n"
-              + "Activate climate control: heat (below 50 F) or cool (above 85 F) the garden now,\n"
-              + "   by up to 15 F. It also runs by itself at the end of every day.\n"
-              + "Pests arrive by themselves, sometimes several kinds on the same day.\n"
-              + "Apply pesticide: remove all pests now.\n"
-              + "End & save: writes a final summary to log.txt and closes the program.\n\n"
-              + "The watering, climate and pest-control systems work by themselves each day.\n\n"
-              + "SAFE TEMPERATURES (a plant loses health on a day outside its range)\n"
-              + safeRanges + "\n"
-              + "READING THE GARDEN\n"
-              + "The bar under each plant is its health:\n"
-              + "   green 75-100, light green 50-74, yellow 25-49, red below 25.\n"
-              + "Small bug pictures in the top-right corner of a square mean the plant has pests.\n"
-              + "A faded picture means the plant is dead.\n"
-              + "The garden diary shows the main events of each day. Every detail is in log.txt.");
+        if (helpWindow == null) {
+            helpWindow = buildHelpWindow();
+        }
+        helpWindow.show();
+        helpWindow.toFront();
+    }
+
+    private Stage buildHelpWindow() {
+        VBox page = new VBox(10);
+        page.setPadding(new Insets(18, 22, 22, 22));
+
+        Label title = new Label("How to use the Garden Simulator");
+        title.getStyleClass().add("app-title");
+        page.getChildren().add(title);
+        page.getChildren().add(helpText("Plant a garden, start the clock and watch your plants respond to "
+                + "weather, temperature and pests. At the end of every garden day the sprinklers, climate "
+                + "control and pest control look after the plants by themselves."));
+
+        page.getChildren().add(helpHeading("Getting started"));
+        page.getChildren().add(helpText("1. Choose a plant under Select Plant, then click an empty square. "
+                + "The grid has " + ROWS + " rows and " + COLUMNS + " columns, so it holds up to "
+                + (ROWS * COLUMNS) + " plants.\n"
+                + "2. Press Start garden. One garden day passes every " + (SCREEN_DAY_MILLIS / 1000)
+                + " seconds. You must plant at least one plant first.\n"
+                + "3. Watch the weather card, the plants and the Garden Diary. Use the Garden Controls "
+                + "whenever you like.\n"
+                + "4. Press End & save when you are done."));
+
+        page.getChildren().add(helpHeading("Top bar"));
+        page.getChildren().add(helpTable(new String[][] {
+                {"Start garden", "Starts the clock. The button then changes to Pause."},
+                {"Pause", "Stops the clock. Press Start garden to continue."},
+                {"Help", "Opens this window."},
+                {"End & save", "Writes the final state of every plant to log.txt and closes the program."}
+        }, false));
+
+        page.getChildren().add(helpHeading("Left panel"));
+        page.getChildren().add(helpTable(new String[][] {
+                {"Weather card", "The day number, today's weather and picture, the temperature in \u00B0F "
+                        + "and how many plants are alive."},
+                {"Select Plant", "The ten plant varieties. Pick one, then click a square in the garden."},
+                {"Sprinkler System", "Tops up every dry plant to its daily water need, right now."},
+                {"Climate Control", "Right now, raises a temperature below 50 \u00B0F or lowers one above "
+                        + "85 \u00B0F, by up to 15 \u00B0F."},
+                {"Pest Control", "Removes all pests from every living plant, right now."},
+                {"Garden Diary", "A short summary of each day, newest first. Every detail is in log.txt."}
+        }, false));
+
+        page.getChildren().add(helpHeading("The garden"));
+        page.getChildren().add(helpText("- Click an empty square to plant the chosen variety.\n"
+                + "- Click a living plant to see its number, type, health, current water, daily water need, "
+                + "safe temperature range, the pests that can attack it and the pests it has now.\n"
+                + "- Click a dead plant's square to plant a new one there.\n"
+                + "- The bar under each plant is its health: green 75-100, light green 50-74, "
+                + "yellow 25-49, red below 25.\n"
+                + "- Small bug pictures in the top-right corner of a square mean the plant has pests.\n"
+                + "- A faded picture means the plant is dead.\n"
+                + "- Opening the program starts an empty garden and a new log.txt, so copy any log you "
+                + "want to keep first."));
+
+        page.getChildren().add(helpHeading("Each new day"));
+        page.getChildren().add(helpText("While the garden runs, every new day gets random weather:"));
+        page.getChildren().add(helpTable(new String[][] {
+                {"Weather", "Chance, temperature and rain"},
+                {"Sunny", "40% of days, 75-115 \u00B0F, no rain"},
+                {"Cloudy", "35% of days, 55-85 \u00B0F, no rain"},
+                {"Rainy", "25% of days, 40-65 \u00B0F, 17-25 water for every living plant"}
+        }, true));
+        page.getChildren().add(helpText("Each of the six pests also has its own "
+                + Math.round(PEST_CHANCE * 100) + "% chance to arrive, so several kinds can come on the "
+                + "same day. A pest attacks 1 to 3 plants that are weak to it."));
+
+        page.getChildren().add(helpHeading("The plants"));
+        String[][] plantRows = new String[PLANT_NAMES.length + 1][];
+        plantRows[0] = new String[] {"Plant", "Type", "Water a day", "Safe temperature", "Pests"};
+        for (int i = 0; i < PLANT_NAMES.length; i++) {
+            Plant sample = ConfigReader.createPlant(PLANT_NAMES[i]);
+            plantRows[i + 1] = new String[] {sample.getSpecies(), sample.getKind(),
+                    "" + sample.getWaterRequirement(),
+                    sample.getMinTemp() + "-" + sample.getMaxTemp() + " \u00B0F",
+                    String.join(", ", sample.getParasites())};
+        }
+        page.getChildren().add(helpTable(plantRows, true));
+        page.getChildren().add(helpText("Every plant is safe between 55 \u00B0F and 75 \u00B0F."));
+
+        page.getChildren().add(helpHeading("Health"));
+        page.getChildren().add(helpText("Every plant starts with 100 health and can never go above 100. "
+                + "Health only changes at the end of the day. A plant loses 10 health if the temperature "
+                + "is outside its safe range, 8 for each pest on it, and more if it is short of water. "
+                + "A plant with no problems heals. At 0 health a plant dies and stays dead."));
+        String[] typeExamples = {"Kale", "Basil", "Pansy", "Cactus"};
+        String[][] typeRows = new String[typeExamples.length + 1][];
+        typeRows[0] = new String[] {"Type", "Lost when short of water", "Healed after a good day"};
+        for (int i = 0; i < typeExamples.length; i++) {
+            Plant sample = ConfigReader.createPlant(typeExamples[i]);
+            typeRows[i + 1] = new String[] {sample.getKind(), "" + sample.getDryDamage(),
+                    "" + sample.getHealAmount()};
+        }
+        page.getChildren().add(helpTable(typeRows, true));
+
+        page.getChildren().add(helpHeading("At the end of every day"));
+        page.getChildren().add(helpText("1. The sprinklers give every living plant the water it still needs.\n"
+                + "2. Climate control raises a temperature below 50 \u00B0F, or lowers one above 85 \u00B0F, "
+                + "by up to 15 \u00B0F. For example, 120 \u00B0F becomes 105 \u00B0F.\n"
+                + "3. Pest control sprays plants that have had pests since an earlier day. "
+                + "New pests stay one night, so press Pest Control to remove them sooner.\n"
+                + "4. Each plant uses its daily water and loses or gains health as described above.\n"
+                + "5. A new day starts at 70 \u00B0F with new weather."));
+
+        page.getChildren().add(helpHeading("The log file"));
+        page.getChildren().add(helpText("Everything that happens is written to log.txt in the project "
+                + "folder, one event per line: day, event, value, plants alive and details."));
+
+        ScrollPane scroller = new ScrollPane(page);
+        scroller.setFitToWidth(true);
+        scroller.setStyle("-fx-background: #fbf8f1; -fx-background-color: #fbf8f1;");
+        Button close = new Button("Close");
+        close.setPrefWidth(90);
+        close.setDefaultButton(true);
+        HBox bottom = new HBox(close);
+        bottom.setAlignment(Pos.CENTER_RIGHT);
+        bottom.setPadding(new Insets(10, 16, 12, 16));
+        VBox root = new VBox(scroller, bottom);
+        VBox.setVgrow(scroller, Priority.ALWAYS);
+
+        Scene scene = new Scene(root, 760, 640);
+        URL css = GardenController.class.getResource("garden.css");
+        if (css != null) {
+            scene.getStylesheets().add(css.toExternalForm());
+        }
+        final Stage window = new Stage();
+        window.setTitle("Garden Simulator Help");
+        window.initOwner(gardenGrid.getScene().getWindow());
+        window.setScene(scene);
+        close.setOnAction(new EventHandler<ActionEvent>() {
+            @Override
+            public void handle(ActionEvent event) {
+                window.hide();
+            }
+        });
+        return window;
+    }
+
+    private Label helpHeading(String text) {
+        Label heading = new Label(text);
+        heading.getStyleClass().add("section-title");
+        heading.setStyle("-fx-font-size: 16;");
+        heading.setPadding(new Insets(10, 0, 0, 0));
+        return heading;
+    }
+
+    private Label helpText(String text) {
+        Label body = new Label(text);
+        body.setWrapText(true);
+        body.setMinHeight(Region.USE_PREF_SIZE);
+        return body;
+    }
+
+    private GridPane helpTable(String[][] rows, boolean hasHeader) {
+        GridPane table = new GridPane();
+        table.setHgap(16);
+        table.setVgap(5);
+        table.getStyleClass().add("card");
+        for (int r = 0; r < rows.length; r++) {
+            for (int c = 0; c < rows[r].length; c++) {
+                Label cell = helpText(rows[r][c]);
+                if (c == 0 || (r == 0 && hasHeader)) {
+                    cell.setStyle("-fx-font-weight: bold;");
+                }
+                if (c < rows[r].length - 1) {
+                    cell.setWrapText(false);
+                    cell.setMinWidth(Region.USE_PREF_SIZE);
+                }
+                table.add(cell, c, r);
+            }
+        }
+        return table;
     }
 
     private void refreshScreen() {
