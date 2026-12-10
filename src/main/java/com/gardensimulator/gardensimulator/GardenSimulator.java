@@ -3,7 +3,7 @@ package com.gardensimulator.gardensimulator;
 import java.util.HashMap;
 
 public class GardenSimulator {
-    private static final long ONE_DAY = 5  * 1000;
+    private static final long ONE_DAY = 10  * 1000;
     private static final int TOTAL_DAYS = 24;
 
     private static GardenSimulationAPI gardenAPI;
